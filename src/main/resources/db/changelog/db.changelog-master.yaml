@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/migrations/001-create-groups.sql
+  - include:
+      file: db/changelog/migrations/002-create-users.sql
+  - include:
+      file: db/changelog/migrations/003-create-questions.sql
+  - include:
+      file: db/changelog/migrations/004-create-exams.sql
+  - include:
+      file: db/changelog/migrations/005-create-results.sql
